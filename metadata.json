@@ -1,0 +1,6 @@
+{
+  "name": "অটো ক্লিকার",
+  "description": "অ্যাক্সেসিবিলিটি সার্ভিস ও ভাসমান প্যানেলসহ সহজ অটো ক্লিকার অ্যাপ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
